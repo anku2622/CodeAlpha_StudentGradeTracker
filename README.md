@@ -29,6 +29,6 @@ java -cp out Main
 ```
 
 ## Author
-[@anamika-y](https://github.com/anamika-y), CodeAlpha Java Programming Intern
+[anku2622](https://github.com/anku2622), CodeAlpha Java Programming Intern
 
-Repository: https://github.com/anamika-y/CodeAlpha_StudentGradeTracker
+Repository: https://github.com/anku2622/CodeAlpha_StudentGradeTracker
